@@ -77,3 +77,6 @@ cd ~/.local/share/capwm && sudo make uninstall
 
 ## Limitações
 Sem bandeja, notificações, bloqueio de tela ou indicadores de rede e bateria. Pensado para um monitor só.
+
+## Opcional 
+Como colocar wallpaper: [WALLPAPER.md](WALLPAPER.md)

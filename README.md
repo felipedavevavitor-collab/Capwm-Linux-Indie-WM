@@ -29,6 +29,7 @@ git clone https://github.com/felipedavevavitor-collab/Capwm-Linux-Indie-WM
 cd Capwm-Linux-Indie-WM
 chmod +x instalar-capwm.sh
 ./instalar-capwm.sh
+(O window manager também roda no Fedora 45 (instalação feita pelo método manual).)
 ```
 
 O instalador:

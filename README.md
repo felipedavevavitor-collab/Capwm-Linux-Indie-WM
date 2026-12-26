@@ -8,7 +8,6 @@
 
 Um window manager pequeno, em mosaico, com atalhos do i3. Feito em C com Xlib e Xft (X11).
 
-**Feito com o Claude**, a IA da Anthropic.
 
 > ⚠️ **Projeto indie e experimental.** Não tem intenção de lucro nem a expectativa de ser usado por alguém no dia a dia. Ele só funciona. **Não há nenhuma garantia:** pode quebrar, travar a sessão ou não rodar na sua máquina. Use por sua conta e risco.
 

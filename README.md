@@ -1,5 +1,7 @@
 # capwm
 
+![Captura de tela do capwm](captura.png)
+
 Um window manager pequeno, em mosaico, com atalhos do i3. Feito em C com Xlib e Xft (X11).
 
 **Feito com o Claude**, a IA da Anthropic.

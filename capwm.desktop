@@ -1,0 +1,6 @@
+[Desktop Entry]
+Name=capwm
+Comment=Window manager em mosaico, leve
+Exec=/usr/local/bin/capwm-session
+TryExec=/usr/local/bin/capwm
+Type=Application

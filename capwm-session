@@ -1,0 +1,3 @@
+#!/bin/sh
+[ -x "$HOME/.config/capwm/autostart.sh" ] && "$HOME/.config/capwm/autostart.sh" &
+exec /usr/local/bin/capwm

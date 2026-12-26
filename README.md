@@ -1,6 +1,6 @@
 # capwm
 
-**Made by Claude**, Anthropic's AI. **Published by** felipedavevavitor-collab.
+**Feito com o Claude**, a IA da Anthropic.
 
 ![Captura de tela do capwm](captura.png)
 

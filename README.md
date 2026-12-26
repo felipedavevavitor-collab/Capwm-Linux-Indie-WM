@@ -1,15 +1,15 @@
 # capwm
 
-Um window manager pequeno, em mosaico, com cara de GNOME capado e atalhos do i3. Feito em C com Xlib e Xft (X11).
+Um window manager pequeno, em mosaico, com atalhos do i3. Feito em C com Xlib e Xft (X11).
 
-**Feito com o Claude**, a IA da Anthropic.
+**Feito com o Claude**, a IA da Anthrop\c.
 
 > ⚠️ **Projeto indie e experimental.** Não tem intenção de lucro nem a expectativa de ser usado por alguém no dia a dia. Ele só funciona. **Não há nenhuma garantia:** pode quebrar, travar a sessão ou não rodar na sua máquina. Use por sua conta e risco.
 
 ## O que ele tem
 - Mosaico: principal + pilha, linhas ou uma janela por vez
 - Barra superior com botão Apps, 9 áreas de trabalho, título e relógio
-- Janelas flutuantes e tela cheia
+- Janelas flutuantes e tela cheia ou mosaico
 - Sem animações e sem compositor
 - Uns 8 a 12 MB de RAM (só o WM, medido em uso leve)
 
@@ -21,7 +21,7 @@ O código não é um fork. As referências de design são:
 
 ## Instalação
 ```sh
-git clone https://github.com/SEU_USUARIO/capwm.git
+git clone https://github.com/felipedavevavitor-collab/Capwm-Linux-Indie-WM
 cd capwm
 chmod +x instalar-capwm.sh
 ./instalar-capwm.sh

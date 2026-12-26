@@ -1,5 +1,7 @@
 # capwm
 
+**Made by Claude**, Anthropic's AI. **Published by** felipedavevavitor-collab.
+
 ![Captura de tela do capwm](captura.png)
 
 ![capwm com janelas em mosaico](captura2.png)
